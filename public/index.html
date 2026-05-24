@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Tracker de Vuelos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Vuelos en Tiempo Real</h2>
+    
+    <div class="buscador">
+        <input type="text" id="codigoVuelo" placeholder="Ej: AA100 (Código IATA)">
+        <button onclick="buscarVuelo()">Buscar Vuelo Específico</button>
+    </div>
+
+    <hr> <button onclick="obtenerVuelos()">Ver Vuelos Generales</button>
+    
+    <div id="resultados"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
